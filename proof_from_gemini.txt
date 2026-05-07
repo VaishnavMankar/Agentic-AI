@@ -1,0 +1,4 @@
+Hello Varun! This file was created by the Gemini CLI agent to prove that I have access to your workspace and filesystem.
+
+I successfully registered the Jupyter kernel in:
+/home/varun/.local/share/jupyter/kernels/ai-agent
